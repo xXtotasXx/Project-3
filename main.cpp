@@ -222,6 +222,6 @@ int main() {
     string inpt;
     cout << "Type: ";
     cin >> inpt;
-    cout << sizeof(inpt_tohex(inpt));
+    cout << inpt_tohex(inpt);
     
 }
