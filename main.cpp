@@ -218,10 +218,20 @@ string inpt_tohex(string inpt)
     return output;
 }
 
+void print_Hex(string inpt,int x)
+{
+    for(int i = (x * 2) -2;i < (x * 2);i++)
+    {
+        string x;
+        x += inpt[i];
+        cout << x;
+    }
+}
+
 int main() {
     string inpt;
     cout << "Type: ";
     cin >> inpt;
-    cout << inpt_tohex(inpt);
+    print_Hex(inpt_tohex(inpt),1);
     
 }
