@@ -2,6 +2,8 @@
 #include <string>
 #include <cmath>
 #include <vector>
+#include <cstdlib>
+#include <ctime>
 using namespace std;
 string chartohex(char val) {
 	string output;
@@ -228,10 +230,23 @@ void print_Hex(string inpt,int x)
     }
 }
 
+int Random_number()
+{
+    int x = (rand() % 9000) + 1000;
+    return x; 
+}
+
 int main() {
+    srand(time(NULL));
     string inpt;
     cout << "Type: ";
     cin >> inpt;
-    print_Hex(inpt_tohex(inpt),1);
+    for(int i = 1;i < inpt_tohex(inpt).length() /2 + 1 ;i++)
+    {
+        print_Hex(inpt_tohex(inpt),i);
+    }
     
+    
+    
+
 }
