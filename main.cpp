@@ -230,10 +230,16 @@ void print_Hex(string inpt,int x)
     }
 }
 
-void Random_number()
+void Randnum()
 {
     int x = (rand() % 9000) + 1000;
     cout << x; 
+}
+
+int Key()
+{
+    int x = rand() % 9;
+    return 0; 
 }
 
 int main() {
@@ -244,7 +250,8 @@ int main() {
     for(int i = 1;i < inpt_tohex(inpt).length() /2 + 1 ;i++)
     {
         print_Hex(inpt_tohex(inpt),i);
-        Random_number();
+        Randnum();
+         
 
     }
     
